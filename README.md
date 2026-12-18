@@ -104,7 +104,7 @@ docker run --rm -p 3000:3000 lidofinance/oracle-monitoring:local
 
 ## Local development
 
-Requires Node.js 26.12.1 or newer (`nvm use` reads `.nvmrc`).
+Requires Node.js 26.15.1 or newer (`nvm use` reads `.nvmrc`).
 
 ```bash
 npm install
@@ -166,7 +166,7 @@ app/rpc-config.ts    RPC endpoint defaults and environment overrides
 tests/               Node test runner suites
 worker/              Cloudflare Workers entry (serves the built app)
 .github/             CI workflow, Dependabot and code owners
-Dockerfile           Production image (Node 26)
+Dockerfile           Production image (Node 26.15.1)
 docker-compose.yml   Local run with Docker Compose
 ```
 
